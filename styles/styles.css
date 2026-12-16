@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #E9EBEF;
+}
+
+.card {
+    width: 780px;
+    height: 480px;
+    background-color: #fff;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+
+}
+
+.panel {
+    padding: 40px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #FF6B35;
+    color: white;
+    text-align: center;
+
+    .panel h2 {
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+
+    .panel p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+}
+
+.form-box {
+    width: 50%;
+    background-color: #F9F9F9;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    h1 {
+        font-size: 34px;
+        font-weight: 700;
+        color: #222;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    .inputs {
+        border: none;
+        padding: 12px 15px;
+        font-size: 14px;
+        color: #EEEEEE;
+    }
+
+    .terms {
+        font-size: 14px;
+        font-weight: 300;
+        color: #888;
+    }
+
+    button {
+        background-color: #FF4B2B;
+        color: white;
+        border: none;
+        padding: 14px;
+        font-weight: 600;
+        font-size: 14px;
+        cursor: pointer;
+
+        &:hover {
+            background-color: #E03A1C;
+            margin-top: 10px;
+        }
+    }
+
+    .switch {
+        color: #555;
+        text-align: center;
+        font-size: 14px;
+        margin-top: 25px;
+    }
+
+    .switch a {
+        color: #FF4B2B;
+        text-decoration: none;
+        font-weight: 600;
+
+    }
+}
